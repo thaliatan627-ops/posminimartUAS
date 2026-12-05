@@ -1,0 +1,22 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+tmp/
+temp/
+
+# Dependencies (if any added later)
+vendor/
+node_modules/
+
+# Local env/config (keep example if created)
+.env
+.env.local
+
+# Uploaded/generated runtime files
+uploads/
+storage/
